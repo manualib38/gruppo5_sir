@@ -1,0 +1,298 @@
+/* Import Google Fonts for a professional look */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@400&family=Orbitron:wght@500;700&display=swap');
+
+:root {
+    /* Colori Ispirati al Networking/Tecnologia */
+    --main-color: #00bcd4; /* Ciano Acqua (Rete) */
+    --accent-color: #ff9800; /* Arancione (Attenzione/Route) */
+    --bg-color: #263238; /* Grigio-Blu Profondo (Console) */
+    --text-color: #eceff1; /* Bianco Leggero */
+    --card-bg: #37474f; /* Grigio Scuro (Pannello) */
+    --hover-color: #00e5ff; /* Ciano brillante */
+    --shadow-color: rgba(0, 188, 212, 0.4); 
+    --glass-background: rgba(40, 55, 71, 0.85); /* Sfondo Glass */
+}
+
+/* BASE STYLES */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    background-image: linear-gradient(135deg, var(--bg-color) 0%, #1e272c 100%);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    background: var(--glass-background);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid var(--card-bg);
+    position: relative;
+}
+
+.main-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3.5em;
+    color: var(--main-color);
+    text-shadow: 0 0 15px var(--shadow-color);
+    margin: 0.2em 0;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--accent-color);
+    font-size: 1.8em;
+    margin-top: 0;
+    border-bottom: 2px solid var(--card-bg);
+    padding-bottom: 10px;
+}
+
+/* BUTTONS */
+.action-button {
+    font-family: 'Montserrat', sans-serif;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1em;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.start-button {
+    background-color: var(--main-color);
+    color: var(--bg-color);
+    margin-top: 30px;
+    border: 2px solid var(--main-color);
+}
+.start-button:hover {
+    background-color: var(--hover-color);
+    box-shadow: 0 0 20px var(--hover-color);
+    transform: translateY(-2px);
+}
+
+/* HOME PAGE SPECIFICS (ARGOMENTI) */
+.creator-info {
+    font-size: 1.1em;
+    padding: 20px;
+    margin-top: 20px;
+    background-color: var(--card-bg);
+    border-radius: 10px;
+    border-left: 5px solid var(--main-color); 
+    text-align: left;
+}
+.creator-info h3 {
+    margin-top: 0;
+    color: var(--text-color);
+    font-size: 1.3em;
+    border: none;
+    padding-bottom: 0;
+}
+.creator-info ul {
+    list-style: none;
+    padding: 0;
+}
+.creator-info li {
+    padding: 5px 0;
+    color: var(--text-color); 
+}
+.creator-info li strong {
+    color: var(--accent-color); 
+}
+
+
+/* BACK BUTTON */
+.back-button {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    color: var(--main-color);
+    text-decoration: none;
+    font-weight: 900;
+    font-family: 'Montserrat', sans-serif;
+    padding: 10px;
+    transition: color 0.3s;
+}
+.back-button:hover {
+    color: var(--hover-color);
+}
+
+/* RISORSE PAGE - CARD LAYOUT */
+.risorse-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.risorsa-card {
+    background-color: var(--card-bg);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    width: calc(33.33% - 20px); 
+    min-width: 280px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid var(--card-bg);
+}
+
+.risorsa-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px var(--shadow-color);
+    border: 1px solid var(--main-color);
+}
+
+.risorsa-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--main-color);
+    font-size: 1.5em;
+    margin-top: 0;
+    border-bottom: 1px solid var(--bg-color);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.risorsa-card p {
+    font-size: 0.95em;
+    color: #b0bec5;
+    min-height: 40px; 
+}
+
+.risorsa-card .action-button {
+    margin-top: 15px;
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+.risorsa-card .action-button:hover {
+    background-color: #ffb74d;
+}
+.risorsa-card a.action-button {
+    pointer-events: all;
+    cursor: pointer;
+}
+
+/* MODAL STYLES */
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 10; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.8); 
+    align-items: center; 
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: var(--card-bg);
+    margin: auto;
+    padding: 30px;
+    border: 1px solid var(--main-color);
+    width: 80%; 
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 5px 30px var(--shadow-color);
+    position: relative;
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.close {
+    color: var(--main-color);
+    float: right;
+    font-size: 30px;
+    font-weight: bold;
+    transition: color 0.3s;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: var(--hover-color);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.embed-responsive {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+}
+.embed-16by9::before {
+    content: "";
+    display: block;
+    padding-top: 56.25%; 
+}
+.embed-responsive video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    border-radius: 10px;
+}
+
+/* Media Query per layout responsivo */
+@media (max-width: 900px) {
+    .risorsa-card {
+        width: calc(50% - 15px); 
+    }
+    .main-title {
+        font-size: 2.5em;
+    }
+}
+
+@media (max-width: 600px) {
+    .risorsa-card {
+        width: 100%; 
+        min-width: unset;
+    }
+    .container {
+        padding: 20px;
+    }
+    .start-button {
+        width: 100%;
+    }
+    .main-title {
+        font-size: 2em;
+    }
+}

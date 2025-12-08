@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Risorse - Routing Statico e RIPv2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@400;500&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="index.html" class="back-button">← Home Progetto</a>
+            <h1 class="main-title" style="font-size: 2.5em;">Documentazione e Risorse Multimediali</h1>
+            <p style="color: #b0bec5;">Esplora i materiali di studio interattivi e la documentazione ufficiale.</p>
+        </header>
+
+        <main class="risorse-grid">
+            
+            <div class="risorsa-card" onclick="document.getElementById('modal-mappa').style.display='flex'">
+                <h3>🗺️ Mappa Concettuale</h3>
+                <p>Struttura visuale e relazioni tra tutti i concetti trattati.</p>
+                <button class="action-button">VISUALIZZA</button>
+            </div>
+
+            <div class="risorsa-card" style="cursor: default;">
+            <h3>📝 Riassunto Completo (Documento)</h3>
+            <p>Documento ufficiale con la teoria dettagliata, pronto per il download.</p>
+            <a href="doc/riassunto.docx" download="Riassunto_Routing.docx" class="action-button">SCARICA DOC</a>
+            </div>
+
+            <div class="risorsa-card" onclick="document.getElementById('modal-video').style.display='flex'">
+                <h3>▶️ Video Esplicativo</h3>
+                <p>Tutorial guidato per una comprensione visiva del funzionamento del routing.</p>
+                <button class="action-button">GUARDA</button>
+            </div>
+
+            <div class="risorsa-card" onclick="document.getElementById('modal-audio').style.display='flex'">
+                <h3>🎧 Dialogo Tecnico</h3>
+                <p>Registrazione audio per ripassare e chiarire i punti cruciali.</p>
+                <button class="action-button">ASCOLTA</button>
+            </div>
+
+            <div class="risorsa-card" style="cursor: default;">
+                <h3>🖼️ Canva (Presentazione)</h3>
+                <p>Infografica interattiva utilizzata durante la spiegazione in aula.</p>
+                <a href="https://www.canva.com/design/DAG4TJeJ17c/r5ri0nioAQ3npE5Tr_HPHg/edit" target="_blank" class="action-button">VAI A CANVA</a>
+            </div>
+
+            <div class="risorsa-card" style="cursor: default;">
+                <h3>🧠 Genially (Quiz di Valutazione)</h3>
+                <p>Test interattivo per misurare la comprensione degli argomenti trattati.</p>
+                <a href="https://view.genially.com/691cc75fddb264cec04a7dfc/interactive-content-routing-statico-e-protocollo-ripv2-quiz" target="_blank" class="action-button">INIZIA IL QUIZ</a>
+            </div>
+
+        </main>
+    </div>
+
+    <div id="modals-area">
+        
+        <div id="modal-mappa" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="document.getElementById('modal-mappa').style.display='none'">&times;</span>
+                <h3 style="color: var(--accent-color);">🗺️ Mappa Concettuale</h3>
+                <img src="img/NotebookLM Mind Map.png" alt="Mappa Concettuale Routing" style="max-width: 100%; height: auto; border-radius: 10px; display: block; margin: 0 auto;">
+                <p style="margin-top: 15px; text-align: center; color: #b0bec5;">(Fonte: NotebookLM)</p>
+            </div>
+        </div>
+
+        <div id="modal-video" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="document.getElementById('modal-video').style.display='none'">&times;</span>
+                <h3 style="color: var(--accent-color);">▶️ Video Esplicativo</h3>
+                <div class="embed-responsive embed-16by9">
+                    <video controls autoplay>
+                        <source src="video/Routing__Statico_vs_Dinamico (1).mp4" type="video/mp4">
+                        Il tuo browser non supporta il tag video.
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-audio" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="document.getElementById('modal-audio').style.display='none'">&times;</span>
+                <h3 style="color: var(--accent-color);">🎧 Dialogo Esplicativo</h3>
+                <audio controls style="width: 100%; margin-top: 15px;">
+                    <source src="audio/Routing_statico_vs_dinamico_RIPv2_come_funziona.m4a" type="audio/mp4">
+                    Il tuo browser non supporta l'elemento audio.
+                </audio>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
